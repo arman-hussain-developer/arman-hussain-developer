@@ -2,9 +2,9 @@
 
 ### Founder, [NextEdgeGrow](https://nextedgegrow.com) · Full Stack Web Developer (React · Next.js · PHP · Laravel · WordPress)
 
-I run **NextEdgeGrow**, a founder-led digital growth agency in Patna, Bihar. We help local businesses across India and Oman get found online and sell more: websites and apps, branding, Google Business Profile and SEO, social media, promotions and video. I also work as a web developer at Adkey Media, Delhi.
+I run **NextEdgeGrow**, a founder-led digital growth agency in Patna, Bihar. We help local businesses across India and Oman get found online and sell more: websites and apps, branding, Google Business Profile and SEO, social media, promotions and video. Before starting the agency full-time I worked as a web developer in Delhi agencies.
 
-2+ years of hands-on delivery · 10+ production websites · end-to-end: design, development, hosting, security, SEO and launch.
+2+ years of hands-on delivery · many client projects across all six services · end-to-end: design, development, hosting, security, SEO and launch.
 
 ## NextEdgeGrow: what we do
 
@@ -35,8 +35,8 @@ I run **NextEdgeGrow**, a founder-led digital growth agency in Patna, Bihar. We 
 - Case studies: Chandani Boutique, All India Admission Solution ([see work](https://nextedgegrow.com/case-studies/)).
 
 ### Web Developer — Adkey Media
-**Aug 2025 – Present | Delhi**
-- Own projects end-to-end: client meetings, development, hosting, domain, security, deployment and maintenance.
+**Aug 2025 – Oct 2026 | Delhi**
+- Owned projects end-to-end: client meetings, development, hosting, domain, security, deployment and maintenance.
 - Built [Pandex](https://pandex.in) from the ground up; [Desh Trust](https://deshtrust.org) with payment gateway and member registration.
 
 ### WordPress & PHP Developer — Odyssey Website Development Company
@@ -47,7 +47,9 @@ I run **NextEdgeGrow**, a founder-led digital growth agency in Patna, Bihar. We 
 **Dec 2023 – Aug 2024 | Delhi**
 - Managed [ADMEC India](https://admecindia.co.in); trained students in HTML, CSS, JS, PHP, MySQL and Git.
 
-## Featured Projects
+## Selected Work
+
+A few public examples are listed below. There are many more client projects across branding, Google & local SEO, social media, promotions and video & reels; ask for the full portfolio or see [nextedgegrow.com](https://nextedgegrow.com/case-studies/).
 
 | Project | What it is |
 | --- | --- |
@@ -64,9 +66,9 @@ I run **NextEdgeGrow**, a founder-led digital growth agency in Patna, Bihar. We 
 ## Contact
 
 - **Phone / WhatsApp:** [+91 99557 10456](https://wa.me/919955710456)
-- **Email:** [contact@nextedgegrow.com](mailto:contact@nextedgegrow.com)
+- **Email:** [contact@nextedgegrow.com](mailto:contact@nextedgegrow.com) · [armanphpdeveloper@gmail.com](mailto:armanphpdeveloper@gmail.com)
 - **Website:** [nextedgegrow.com](https://nextedgegrow.com)
 - **LinkedIn:** [linkedin.com/in/arman-developer](https://www.linkedin.com/in/arman-developer/)
-- **Location:** Patna, Bihar · Delhi
+- **Location:** Patna, Bihar (working with clients across India & Oman)
 
 Open to agency projects, freelance work and long-term collaborations.
