@@ -1,82 +1,72 @@
 # Arman Hussain
 
-### Full Stack Web Developer | React.js · Next.js · PHP · Laravel · WordPress · MySQL
+### Founder, [NextEdgeGrow](https://nextedgegrow.com) · Full Stack Web Developer (React · Next.js · PHP · Laravel · WordPress)
 
-I am a Full Stack Web Developer based in Delhi with 2+ years of hands-on experience across the complete product lifecycle — design, development, deployment, hosting, security, and post-launch management.
+I run **NextEdgeGrow**, a founder-led digital growth agency in Patna, Bihar. We help local businesses across India and Oman get found online and sell more: websites and apps, branding, Google Business Profile and SEO, social media, promotions and video. I also work as a web developer at Adkey Media, Delhi.
 
-I have delivered 10+ production websites, including e-commerce platforms, NGO portals, payment gateway integrations, member registration systems, and business websites. I enjoy owning projects end-to-end and turning business requirements into reliable digital products.
+2+ years of hands-on delivery · 10+ production websites · end-to-end: design, development, hosting, security, SEO and launch.
+
+## NextEdgeGrow: what we do
+
+1. **Websites & Apps**: business sites, e-commerce, payment gateways, landing pages
+2. **Branding & Graphic Design**: logos, brand kits, social creatives
+3. **Google & Local SEO**: Google Business Profile, on-page and technical SEO, AEO / GEO
+4. **Social Media**: Instagram, Facebook, LinkedIn content and inbox automation
+5. **Promotions**: ad creatives and campaign strategy
+6. **Video & Reels**: talking-head edits, animated reels, captions
+
+🌐 [nextedgegrow.com](https://nextedgegrow.com) · 📸 [@nextedgegrow](https://instagram.com/nextedgegrow) · 💬 [WhatsApp](https://wa.me/919955710456)
 
 ## Technical Skills
 
-- **Frontend:** React.js, Next.js, JavaScript, jQuery, HTML5, CSS3, Tailwind CSS, Bootstrap
-- **Backend:** PHP, Laravel, MySQL, REST APIs
-- **CMS & E-commerce:** WordPress, Elementor, e-commerce development, payment gateway integration
-- **SEO & Marketing:** On-Page SEO, Technical SEO, Google Business Profile optimization, landing pages
-- **Tools & Design:** Git, cPanel, hosting and domain management, Figma, Adobe XD, Photoshop, Canva
-- **Currently Learning:** Flutter and Dart for cross-platform app development
+- **Frontend:** React.js, Next.js, JavaScript, Tailwind CSS, GSAP, Three.js / WebGL
+- **Backend:** PHP, Laravel, MySQL, REST APIs, Node.js
+- **CMS & E-commerce:** WordPress, Elementor, payment gateway integration
+- **SEO & Marketing:** Technical SEO, Google Business Profile, Search Console, Meta Business Suite
+- **Design & Video:** Figma, Canva, Photoshop, Remotion, ffmpeg
+- **Ops:** Git, Hostinger, cPanel, domains, SSL and security
+- **Learning:** Flutter & Dart
 
-## Professional Experience
+## Experience
+
+### Founder — NextEdgeGrow
+**2025 – Present | Patna (serving India & Oman)**
+- Run client work end-to-end: strategy, design, development, SEO, social and video.
+- Case studies: Chandani Boutique, All India Admission Solution ([see work](https://nextedgegrow.com/case-studies/)).
 
 ### Web Developer — Adkey Media
 **Aug 2025 – Present | Delhi**
-
-- Own projects end-to-end: client discussion, development, hosting, domain, security, deployment, and maintenance.
-- Built [Pandex](https://pandex.in) independently from the ground up.
-- Developed [Desh Trust](https://deshtrust.org) with payment gateway and member registration integration.
-- Delivered websites across e-commerce, travel, NGO, and business domains.
-- Lead client meetings and coordinate project execution with the team.
+- Own projects end-to-end: client meetings, development, hosting, domain, security, deployment and maintenance.
+- Built [Pandex](https://pandex.in) from the ground up; [Desh Trust](https://deshtrust.org) with payment gateway and member registration.
 
 ### WordPress & PHP Developer — Odyssey Website Development Company
 **Sep 2024 – Feb 2025 | Delhi**
+- Delivered [SPSU](https://spsu.ac.in), [Pioneer Group India](https://pioneergroupindia.com), [Subhaa Group](https://subhaagroup.com), [Nimble Kids](https://nimblekidsz.com).
 
-- Delivered and maintained client projects including [SPSU](https://spsu.ac.in), [Pioneer Group India](https://pioneergroupindia.com), [Subhaa Group](https://subhaagroup.com), and [Nimble Kids](https://nimblekidsz.com).
-- Built responsive WordPress and PHP solutions with Elementor, JavaScript, jQuery, and MySQL.
-- Managed On-Page SEO, hosting, deployment, and production updates.
-
-### Junior Web Developer, Lab In-charge & Trainer — ADMEC Multimedia Institute
+### Junior Web Developer & Trainer — ADMEC Multimedia Institute
 **Dec 2023 – Aug 2024 | Delhi**
-
-- Managed the institute's official website, [ADMEC India](https://admecindia.co.in).
-- Worked with WordPress, Elementor, Laravel, SEO, and UI/UX tools.
-- Trained students in HTML, CSS, Bootstrap, JavaScript, PHP, MySQL, and Git.
+- Managed [ADMEC India](https://admecindia.co.in); trained students in HTML, CSS, JS, PHP, MySQL and Git.
 
 ## Featured Projects
 
-| Project | Contribution |
+| Project | What it is |
 | --- | --- |
-| **[pandex.in](https://pandex.in)** · [Source](https://github.com/arman-hussain-developer/pandex-in) | Flagship industrial catalogue and lead-generation platform built and delivered end-to-end, including responsive development, technical SEO, hosting and security |
-| [pandexstorage.com](https://pandexstorage.com) · [Source](https://github.com/arman-hussain-developer/pandex-storage) | Dynamic industrial storage catalogue with product, enquiry and database-managed content workflows |
-| [pandexracking.com](https://www.pandexracking.com) · [Source](https://github.com/arman-hussain-developer/pandex-racking) | PHP and MySQL racking platform with custom content management, blogs, galleries and enquiry automation |
-| [Pandex Business Systems](https://github.com/arman-hussain-developer/pandex-business-systems) | Responsive industrial storage and material-handling catalogue website |
-| [Palletracks](https://github.com/arman-hussain-developer/palletracks) | Product-led pallet-racking website with responsive enquiry experience |
-| [deshtrust.org](https://deshtrust.org) | NGO portal with payment gateway and member registration system |
-| [himalayacrafts.in](https://himalayacrafts.in) · [Source](https://github.com/arman-hussain-developer/himalayacrafts-laravel) | Full website delivery across development, hosting, and SEO |
-| [aisholidays.com](https://aisholidays.com) · [Source](https://github.com/arman-hussain-developer/aisholidays-nextjs) | Travel business website delivered end-to-end |
-| [behatreenjeevanfoundation.com](https://behatreenjeevanfoundation.com) | NGO website development and deployment |
-| [rameshwarias.com](https://rameshwarias.com) · [Source](https://github.com/arman-hussain-developer/rameshwarias-php) | Dynamic coaching platform with courses and registration workflows |
-| [ramias.org](https://ramias.org) | Dynamic coaching platform; payment integration in progress |
-| [allindiaadmissionsolution.com](https://allindiaadmissionsolution.com) | Freelance development and ongoing maintenance |
-
-## What I Bring
-
-- End-to-end project ownership
-- Clear client and team communication
-- Responsive, SEO-friendly development
-- Hosting, domain, deployment, and security management
-- Practical experience with real clients and production deadlines
-
-## Education
-
-- **Bachelor of Arts** — Jai Prakash University, 2020–2024
-- **Web/Multimedia Management & Webmaster Program** — ADMEC Multimedia Institute, Delhi, 2023–2024
+| **[nextedgegrow.com](https://nextedgegrow.com)** | My agency site: Next.js, GSAP, technical SEO, hosted on Hostinger |
+| **[pandex.in](https://pandex.in)** · [Source](https://github.com/arman-hussain-developer/pandex-in) | Industrial catalogue and lead-generation platform |
+| [pandexstorage.com](https://pandexstorage.com) · [Source](https://github.com/arman-hussain-developer/pandex-storage) | Storage catalogue with enquiry workflows |
+| [pandexracking.com](https://www.pandexracking.com) · [Source](https://github.com/arman-hussain-developer/pandex-racking) | PHP/MySQL racking platform with custom CMS |
+| [deshtrust.org](https://deshtrust.org) | NGO portal with payments and member registration |
+| [himalayacrafts.in](https://himalayacrafts.in) · [Source](https://github.com/arman-hussain-developer/himalayacrafts-laravel) | Laravel e-commerce / craft site |
+| [aisholidays.com](https://aisholidays.com) · [Source](https://github.com/arman-hussain-developer/aisholidays-nextjs) | Travel business website (Next.js) |
+| [rameshwarias.com](https://rameshwarias.com) · [Source](https://github.com/arman-hussain-developer/rameshwarias-php) | Coaching platform with courses and registration |
+| [allindiaadmissionsolution.com](https://allindiaadmissionsolution.com) | Education site, development and maintenance |
 
 ## Contact
 
-- **Phone:** [+91 99557 10456](tel:+919955710456)
-- **Email:** [armanphpdeveloper@gmail.com](mailto:armanphpdeveloper@gmail.com)
+- **Phone / WhatsApp:** [+91 99557 10456](https://wa.me/919955710456)
+- **Email:** [contact@nextedgegrow.com](mailto:contact@nextedgegrow.com)
+- **Website:** [nextedgegrow.com](https://nextedgegrow.com)
 - **LinkedIn:** [linkedin.com/in/arman-developer](https://www.linkedin.com/in/arman-developer/)
-- **Location:** Delhi, India
+- **Location:** Patna, Bihar · Delhi
 
-Open to full-time roles, freelance projects, and long-term collaborations with founders, agencies, and recruiters.
-
-> Ownership, technical clarity, and disciplined delivery — from first discussion to production launch.
+Open to agency projects, freelance work and long-term collaborations.
